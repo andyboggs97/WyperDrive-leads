@@ -1,0 +1,14 @@
+# Secrets
+config.json
+service_account.json
+.env
+
+# Scraped data & logs
+*.csv
+*.log
+*.xlsx
+yelp_history.json
+
+# Python cache
+__pycache__/
+*.pyc
